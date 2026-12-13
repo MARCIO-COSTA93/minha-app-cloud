@@ -6,7 +6,7 @@ def test_health_endpoint():
     assert resp.status_code == 200
     data = resp.get_json()
     assert data["status"] == "ok"
-    assert data["aluno_id"] == "aluno-0000"
+    assert data["aluno_id"] == "aluno-5252"
 
 def test_put_item_invalido():
     client = app.test_client()
